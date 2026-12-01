@@ -1,0 +1,29 @@
+# icecoast.jeffventures.org — Cloudflare Worker
+#
+# Deploy with Wrangler (free tier). See README.md for the full guide.
+#   npx wrangler deploy
+
+name = "icecoast-conditions"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+# Serve ./public (index.html) as static assets. The Worker handles /api/*
+# and everything else falls through to these files.
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# Custom domain — add this AFTER the first deploy, or add the domain in the
+# Cloudflare dashboard (Workers & Pages → icecoast-conditions → Settings →
+# Domains → Add custom domain → icecoast.jeffventures.org).
+# Uncomment to manage the route from wrangler instead:
+# [[routes]]
+# pattern = "icecoast.jeffventures.org"
+# custom_domain = true
+
+# Workers Logs — invocation logs, console output, and uncaught exceptions
+# land in the Cloudflare dashboard (Workers & Pages → icecoast-conditions →
+# Observability). head_sampling_rate = 1 logs 100% of requests.
+[observability]
+enabled = true
+head_sampling_rate = 1
