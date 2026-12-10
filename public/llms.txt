@@ -1,0 +1,29 @@
+# Ice Coast Conditions
+
+> Live Ice Coast (East Coast / Northeast) ski conditions: roads, resorts, and snow — the Northeast at a glance, before you drive up.
+> https://icecoast.jeffventures.org/
+
+## What this site is
+
+Ice Coast Conditions is a single-page dashboard for Northeast skiing. It covers 43 ski resorts across Vermont, New Hampshire, Maine, New York, Massachusetts, Pennsylvania, and New Jersey (plus Tremblant in Quebec), with live road conditions on the drive up and a 7-day snow forecast. Data refreshes every 10 minutes via a Cloudflare Worker; road data is cached for 5 minutes.
+
+## Sections
+
+- **Roads to the mountains** — New England 511 live incidents for VT, NH, and ME on I-89, I-91, I-93, VT-100, VT-4, NH-16, I-95, and US-2. NY, MA, PA, and NJ roads link out to their state 511 pages (511NY, Mass511, 511PA).
+- **Resorts** — Lift status where available, resort-reported snow (base, 24h new, season total), and the snow forecast for each mountain. Filter by season pass: Ikon, Epic, Indy, or Independent. Each resort links to its official site. Users can pin favorite resorts and highways to the top.
+- **Weather & snow forecast** — Today plus the next 6 days per mountain area: snowfall in inches, high/low temperatures in °F, wind in mph, model range, snow level, and day/night split. Headline snowfall from the National Weather Service; model range, snow level, and day/night split from Open-Meteo.
+
+## Data sources
+
+New England 511 (C2C incident feed) · lift status direct from the resorts · resort-reported snow · Ikon, Epic, and Indy Pass rosters (verified Dec 1, 2026) · National Weather Service · Open-Meteo · OpenSkiMap / OpenStreetMap (lift and run counts).
+
+## Related sites
+
+- [JeffVentures](https://jeffventures.org/) — home of the JeffVentures network
+- [Tahoe Conditions](https://tahoe.jeffventures.org/)
+- [Utah Conditions](https://utah.jeffventures.org/)
+- [Colorado Conditions](https://colorado.jeffventures.org/)
+- [Canada Conditions](https://canada.jeffventures.org/)
+- [Japan Conditions](https://japan.jeffventures.org/)
+- [JeffVentures Videos](https://videos.jeffventures.org/)
+- [JeffEats](https://jeffeats.jeffventures.org/)
